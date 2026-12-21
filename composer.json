@@ -1,0 +1,23 @@
+{
+    "name": "easyx/laravel-remote-relation",
+    "description": "Laravel remote relation as native Relation",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "EasyX\\RemoteRelation\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "EasyX",
+            "email": "support@easyx.ru"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "illuminate/database": "^13.0",
+        "illuminate/http": "^13.0",
+        "illuminate/support": "^13.0"
+    }
+}
